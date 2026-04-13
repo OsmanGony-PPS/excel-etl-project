@@ -1,0 +1,5 @@
+employee_id,name,department,salary,bonus
+1,Osman,IT,60000.0,3000.0
+2,Ali,HR,48000.0,2400.0
+3,Sara,FINANCE,72000.0,3600.0
+4,Rahim,IT,66000.0,3300.0
